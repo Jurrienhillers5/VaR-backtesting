@@ -6,8 +6,8 @@ Shortfall is most reliable for a diversified portfolio, and how
 can we tell?
 
 ## Data and portfolio
-- Assets: (list tickers and what each represents)
-- Period: (start date – end date)
+- Assets: iShares Russell 2000 ETF (IWM), iShares 20+ Year Treasury Bond ETF (TLT), iShares MSCI Emerging Markets ETF (EEM), SPDR Gold Shares (GLD)
+- Period: 1 januari 2012, 14 december 2026
 - Weights: equal
 - Source: Yahoo Finance via yfinance
 
